@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Form Container -->
+    <div class="container">
+        <!-- Form Header -->
+      <header class="header">
+        <h1 id="title" class="title text-center">MARS Learning Survey Form</h1>
+        <p id="description" class="description text-center">
+          Thank you for taking the time to help us improve the platform
+        </p>
+      </header>
+      <!-- Form Section -->
+      <form action="" id="survey-form">
+        <div class="form-group">
+          <label for="name" id="name-label">Name</label>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            class="form-control"
+            placeholder="Enter Your Name"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="email" id="email-label">Email</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            class="form-control"
+            placeholder="Enter Your Email"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="age" id="number-label"
+            >Age <span class="clue">(Optional)</span></label
+          >
+          <input
+            type="number"
+            name="age"
+            id="number"
+            min="10"
+            max="99"
+            class="form-control"
+            placeholder="Enter Your Age"
+          />
+        </div>
+        <div class="form-group">
+          <p>Which option best describes your current role?</p>
+          <select name="role" id="dropdown" class="form-control" required>
+            <option value="" disabled selected>Select current role</option>
+            <option value="student">Student</option>
+            <option value="job">Job Seeker</option>
+            <option value="freelancer">Freelancer</option>
+            <option value="Prefer">Prefer not to say</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <p>Would you recommend MARS Learning to a friend?</p>
+          <label for="definitely">
+            <input
+              type="radio"
+              name="user-recommend"
+              id="definitely"
+              value="definitely"
+              class="input-radio"
+            />
+            Definitely
+          </label>
+          <label for="maybe">
+            <input
+              type="radio"
+              name="user-recommend"
+              id="maybe"
+              value="maybe"
+              class="input-radio"
+            />
+            Maybe
+          </label>
+          <label for="not-sure">
+            <input
+              type="radio"
+              name="user-recommend"
+              id="not-sure"
+              value="not-sure"
+              class="input-radio"
+            />
+            Not Sure
+          </label>
+        </div>
+        <div class="form-group">
+          <p>What is your favorite feature of MARS Learning?</p>
+          <select
+            name="user-favorite"
+            id="feature"
+            class="form-control"
+            required
+          >
+            <option value="" disabled selected>Select an option</option>
+            <option value="challenges">Challenges</option>
+            <option value="projects">Projects</option>
+            <option value="community">Community</option>
+            <option value="openSource">Open Source</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <p>
+            What would you like to see improved?
+            <span class="clue">(Check all that apply)</span>
+          </p>
+          <label for="front-end-projects">
+            <input
+              type="checkbox"
+              name="user-like"
+              id="front-end-projects-checkbox"
+              value="front-end-projects"
+              class="input-checkbox"
+            />
+            Front-end Projects
+          </label>
+          <label for="back-end-projects">
+            <input
+              type="checkbox"
+              name="user-like"
+              id="back-end-projects-checkbox"
+              value="back-end-projects"
+              class="input-checkbox"
+            />
+            Back-end Projects
+          </label>
+          <label for="challenges">
+            <input
+              type="checkbox"
+              name="user-like"
+              id="challenges-checkbox"
+              value="challenges"
+              class="input-checkbox"
+            />
+            Challenges
+          </label>
+          <label for="community">
+            <input
+              type="checkbox"
+              name="user-like"
+              id="community-checkbox"
+              value="community"
+              class="input-checkbox"
+            />
+            Community
+          </label>
+          <label for="additional-course">
+            <input
+              type="checkbox"
+              name="user-like"
+              id="additional-course-checkbox"
+              value="additional-course"
+              class="input-checkbox"
+            />
+            Additional Course
+          </label>
+        </div>
+        <div class="form-group">
+          <p>Any comments or suggestions?</p>
+          <textarea
+            name="comment"
+            id="comments"
+            class="input-textarea"
+            placeholder="Enter your comment here....."
+          ></textarea>
+        </div>
+        <div class="form-group">
+          <button type="submit" id="submit" class="submit-button">
+            Submit
+          </button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
